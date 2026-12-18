@@ -152,3 +152,7 @@ npm run build         # Production build
 ## Tech Stack
 
 TypeScript, Node.js, commander, js-yaml, chokidar, vitest, tsup
+
+---
+
+Built by [Dimitrije Dragašević](https://dimitrije.sh).
